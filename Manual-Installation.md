@@ -2,6 +2,8 @@
 
 If `react-native link` doesn't work for you, you can manually add the following lines of code to your app.
 
+### Android
+
 In `android/settings.gradle`:
 
 ```java
@@ -32,4 +34,11 @@ import com.azendoo.reactnativesnackbar.SnackbarPackage;  // <- add this
           new SnackbarPackage() // <- add this
       );
     }
+```
+
+### iOS
+
+```bash
+cd ios
+pod install
 ```
