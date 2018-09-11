@@ -38,6 +38,8 @@ import com.azendoo.reactnativesnackbar.SnackbarPackage;  // <- add this
 
 ### iOS
 
+In your terminal from your app's directory:
+
 ```bash
 cd ios
 pod install
